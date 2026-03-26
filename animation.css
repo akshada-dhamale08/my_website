@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: lightblue;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .box {
+            border: 2px solid black;
+            padding: 15px;
+            margin: 20px auto;
+            width: 60%;
+            background-color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Welcome to my website</h1>
+
+    <div class="box">
+        <p>This website is created using HTML and hosted on an open-source platform.</p>
+    </div>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <script>
+        function showMessage() {
+            alert("Website hosted successfully");
+        }
+    </script>
+
+</body>
+</html>
